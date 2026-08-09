@@ -19,7 +19,7 @@ def transform_logs(text):
      else:
       return "th" 
 
-    def parse_and_format_date(match: re.Match):
+    def parse_and_format_date(match):
         date_str = match.group(0)
         dt = datetime.strptime(date_str, "%d/%m/%Y %H:%M")
         day_with_suffix = f"{dt.day}{get_ordinal_suffix(dt.day)}"
